@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rachel Hang-Rothman | Cornell Dyson '30</title>
+<meta name="description" content="Rachel Hang-Rothman, Applied Economics and Management student at Cornell's Dyson School. Marketing, PR and fashion program experience.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rachel Hang-Rothman | Cornell Dyson '30">
+<meta property="og:description" content="Applied Economics &amp; Management student at Cornell with experience in fashion PR, marketing and community programs.">
+<meta name="theme-color" content="#55423d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffc0ad'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='800' fill='%23271c19' text-anchor='middle'%3ERH%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+  /* Palette: Happy Hues #16 (happyhues.co/palettes/16) */
+  :root{
+    --bg:#55423d;          /* cocoa background */
+    --bg-deep:#271c19;     /* deep espresso: alt sections, nav, cards */
+    --headline:#fffffe;
+    --text:#fff3ec;
+    --muted:#e4d3ca;       /* softened paragraph tone for metadata */
+    --peach:#ffc0ad;       /* buttons, tags, contact section */
+    --pink:#e78fb3;        /* highlights */
+    --plum:#9656a1;        /* links/labels on light backgrounds */
+    --stroke:#140d0b;
+    --line:rgba(255,243,236,.12);
+    --sans: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --nav-h:62px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 12px)}
+  body{font-family:var(--sans);color:var(--text);background:var(--bg);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+  a{color:var(--pink)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+  h1,h2,h3,h4,.brand{color:var(--headline)}
+
+  /* nav */
+  .nav{position:sticky;top:0;z-index:10;background:rgba(39,28,25,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--nav-h);gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-size:1.08rem;font-weight:800;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+  .dots{display:inline-flex}
+  .dots i{width:16px;height:16px;border-radius:50%;border:2px solid var(--stroke);margin-left:-6px;display:block}
+  .dots i:first-child{margin-left:0;background:var(--pink)}
+  .dots i:nth-child(2){background:var(--peach)}
+  .dots i:nth-child(3){background:var(--plum)}
+  .nav ul{list-style:none;display:flex;gap:4px}
+  .nav ul a{display:block;padding:8px 13px;border-radius:6px;text-decoration:none;color:var(--text);font-size:.93rem;font-weight:600;transition:background .2s,color .2s}
+  .nav ul a:hover,.nav ul a.active{background:var(--peach);color:var(--bg-deep)}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:42px;cursor:pointer;color:var(--headline)}
+  .menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:18px;height:2px;background:currentColor;margin:0 auto;position:relative;content:""}
+  .menu-btn span::before{position:absolute;top:-6px}
+  .menu-btn span::after{position:absolute;top:6px}
+
+  /* hero */
+  .hero{padding:80px 0 72px}
+  .hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center}
+  .eyebrow{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--peach);font-weight:700;margin-bottom:16px}
+  h1{font-size:clamp(2.5rem,6.4vw,4.2rem);line-height:1.04;font-weight:800;letter-spacing:-.025em}
+  .title{margin-top:20px;font-size:1.15rem;color:var(--text);max-width:32ch;line-height:1.75}
+  .hero-cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:14px 26px;border-radius:4px;font-weight:700;font-size:.98rem;text-decoration:none;border:2px solid var(--peach);transition:transform .2s,background .2s,color .2s}
+  .btn.primary{background:var(--peach);color:var(--bg-deep)}
+  .btn.ghost{color:var(--peach);background:transparent}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.ghost:hover{background:var(--peach);color:var(--bg-deep)}
+  .photo{position:relative;justify-self:end;width:100%;max-width:330px}
+  .photo img,.photo .ph{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:10px;border:3px solid var(--stroke);box-shadow:14px 14px 0 var(--pink);background:var(--plum)}
+  .photo .ph{display:none;align-items:center;justify-content:center;font-size:4rem;font-weight:800;color:var(--headline)}
+  .photo.noimg img{display:none}
+  .photo.noimg .ph{display:flex}
+
+  /* sections */
+  section{padding:68px 0}
+  section.deep{background:var(--bg-deep)}
+  h2{font-size:clamp(1.8rem,4.2vw,2.4rem);margin-bottom:30px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+  h2 small{display:block;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--peach);font-weight:700;margin-bottom:8px}
+  .about p{font-size:1.15rem;max-width:62ch;line-height:1.8}
+  h3.group{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:38px 0 14px;font-weight:700}
+  h3.group:first-of-type{margin-top:0}
+
+  .card{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--pink);border-radius:8px;padding:24px 26px;margin-bottom:16px}
+  section:not(.deep) .card{background:var(--bg-deep)}
+  .card-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap}
+  .card h4{font-size:1.2rem;font-weight:800;letter-spacing:-.01em}
+  .role{color:var(--peach);font-weight:700;font-size:.98rem;margin-top:2px}
+  .meta{color:var(--muted);font-size:.88rem;white-space:nowrap}
+  .card ul{margin-top:12px;padding-left:20px}
+  .card li{margin-top:6px}
+  .card li::marker{color:var(--pink)}
+  .card p.detail{margin-top:8px}
+
+  .tags{display:flex;flex-wrap:wrap;gap:10px}
+  .tags span{background:var(--peach);color:var(--bg-deep);border:2px solid var(--stroke);border-radius:6px;padding:8px 16px;font-size:.93rem;font-weight:700}
+
+  /* contact: light peach block, as in the palette's "light section" */
+  #contact{background:var(--peach);color:var(--bg-deep)}
+  #contact h2{color:var(--bg-deep)}
+  #contact h2 small{color:var(--plum)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .contact-grid a{display:block;background:var(--headline);border:2px solid var(--stroke);border-radius:8px;padding:22px 24px;text-decoration:none;color:var(--bg-deep);box-shadow:6px 6px 0 var(--stroke);transition:transform .2s,box-shadow .2s}
+  .contact-grid a:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--stroke)}
+  .contact-grid .label{display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--plum);font-weight:800;margin-bottom:4px}
+  .contact-grid .val{font-weight:700;word-break:break-word}
+
+  .outside{margin-top:28px;color:var(--muted);font-size:.95rem}
+  .outside strong{color:var(--headline);font-weight:700}
+
+  /* subtle entrance: short fade + small upward translate, max 400ms */
+  .js .reveal{opacity:0;transform:translateY(12px);transition:opacity 400ms ease-out,transform 400ms ease-out}
+  .js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .js .reveal{opacity:1;transform:none;transition:none}
+  }
+
+  footer{padding:32px 0 44px;color:var(--text);font-size:.85rem;text-align:center;background:var(--bg)}
+
+  @media (max-width:760px){
+    body{font-size:16px}
+    .menu-btn{display:block}
+    .nav ul{display:none;position:absolute;top:var(--nav-h);left:0;right:0;flex-direction:column;background:var(--bg-deep);border-bottom:1px solid var(--line);padding:8px 16px 16px}
+    .nav ul.open{display:flex}
+    .nav ul a{padding:12px 14px;font-size:1rem}
+    .hero{padding:40px 0 40px}
+    .hero .wrap{grid-template-columns:1fr;gap:36px}
+    .photo{justify-self:start;max-width:240px;order:-1}
+    .photo img,.photo .ph{box-shadow:10px 10px 0 var(--pink)}
+    section{padding:44px 0}
+    .card{padding:20px}
+    .meta{white-space:normal}
+    .contact-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:360px){
+    .wrap{padding:0 16px}
+    .brand{font-size:1rem}
+    .card{padding:18px 16px}
+    .tags span{padding:7px 13px;font-size:.88rem}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Rachel Hang-Rothman</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+    <ul id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Cornell University &middot; Dyson School</p>
+      <h1>Rachel<br>Hang-Rothman</h1>
+      <p class="title">Applied Economics &amp; Management student with experience in fashion PR, marketing and community programs.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/rachelhang-rothman" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="photo" id="photo">
+      <img src="profile.jpg" alt="Portrait of Rachel Hang-Rothman" width="900" height="1125" onerror="document.getElementById('photo').classList.add('noimg')">
+      <div class="ph" aria-hidden="true">RH</div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2><small>About</small>Fashion, marketing &amp; community</h2>
+      <p>I'm a first-year Applied Economics and Management student at Cornell's Dyson School, and a Dyson Scholar and Milken Scholar. For the past two years I've worked where fashion meets marketing: pitching 1,300+ press contacts and stylists for a PR firm, and founding a program that taught 50+ kids at three locations to upcycle and customize their own clothes. I'm especially drawn to sustainability in fashion, which I studied through independent research on California's textile recovery law.</p>
+    </div>
+  </section>
+
+  <section id="experience" class="deep">
+    <div class="wrap">
+      <h2><small>Experience</small>Where I've worked</h2>
+
+      <h3 class="group">Professional</h3>
+
+      <article class="card">
+        <div class="card-head">
+          <h4>Monique Jones Public Relations</h4>
+          <span class="meta">May 2025 – May 2026 &middot; Remote</span>
+        </div>
+        <div class="role">Marketing Intern</div>
+        <ul>
+          <li>Researched and pitched 1,300+ press writers, celebrities and stylists, securing partnerships with outlets like Vogue and The New York Times for four brand launches and campaigns.</li>
+          <li>Personalized and packaged 50 branded PR products for celebrity clients and influencers, and tracked orders, sizes and shipping in Google Sheets.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h4>Fashion Initiative</h4>
+          <span class="meta">Nov 2024 – Apr 2026 &middot; Hawthorne, CA</span>
+        </div>
+        <div class="role">Fashion Program Founder</div>
+        <ul>
+          <li>Founded and taught a self-expression fashion program at three youth-focused locations, serving 50+ underserved kids ages 7–18 with weekly lessons on upcycling and customizing clothing.</li>
+          <li>Built two fashion shows from the ground up, including the runway, promotion and public-speaking coaching, and raised about $2K through bake sales for materials.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h4>Yaya's Boutique</h4>
+          <span class="meta">May 2024 – Jul 2024 &middot; Manhattan Beach, CA</span>
+        </div>
+        <div class="role">Retail Sales Assistant</div>
+        <ul>
+          <li>Provided personal styling to 20+ customers a day, curating displays and arranging in-store styling appointments.</li>
+          <li>Tracked daily sales of $1K+ and trained a new hire on store operations and the POS system.</li>
+        </ul>
+      </article>
+
+      <h3 class="group">Leadership &amp; Research</h3>
+
+      <article class="card">
+        <div class="card-head">
+          <h4>Mira Costa Fashion Narrative Club</h4>
+          <span class="meta">Sep 2024 – May 2026 &middot; Manhattan Beach, CA</span>
+        </div>
+        <div class="role">Founder &amp; President</div>
+        <ul>
+          <li>Led a 40-member club, coordinating rotating teams of 10–12 writers and designers to produce <em>Fashion Narrative</em>, a monthly newsletter on fashion's cultural and sociopolitical impact.</li>
+          <li>Gave monthly presentations to 30+ people and raised $4K+ through fundraisers and outreach events.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h4>Mira Costa AP Capstone Program</h4>
+          <span class="meta">Aug 2024 – Jun 2026 &middot; Manhattan Beach, CA</span>
+        </div>
+        <div class="role">Independent Researcher</div>
+        <ul>
+          <li>Compared California's Responsible Textile Recovery Act (SB-707) with three federal sustainability laws, using a custom 8-category scoring framework.</li>
+          <li>Identified gaps in federal textile-waste policy and recommended improvements to national sustainability policy.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2><small>Education</small>Where I study</h2>
+
+      <article class="card">
+        <div class="card-head">
+          <h4>Cornell University, SC Johnson College of Business</h4>
+          <span class="meta">Expected May 2030 &middot; Ithaca, NY</span>
+        </div>
+        <div class="role">B.S. Applied Economics and Management, Charles H. Dyson School</div>
+        <p class="detail">Dyson Scholar (2026–2027)</p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h4>Mira Costa High School</h4>
+          <span class="meta">Aug 2022 – Jun 2026 &middot; Manhattan Beach, CA</span>
+        </div>
+        <div class="role">GPA 4.41 &middot; ACT 36</div>
+        <p class="detail">Milken Scholar (2026) &middot; Manhattan Beach Coordinating Council Awardee</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="deep">
+    <div class="wrap">
+      <h2><small>Skills</small>What I bring</h2>
+      <h3 class="group">Marketing &amp; communication</h3>
+      <div class="tags accent">
+        <span>PR Pitching</span><span>Public Speaking</span><span>Writing</span><span>Social Media Content</span>
+      </div>
+      <h3 class="group">Research, tools &amp; languages</h3>
+      <div class="tags accent">
+        <span>Policy Research</span><span>Google Workspace</span><span>Canva</span><span>French (conversational)</span>
+      </div>
+      <p class="outside"><strong>Outside work:</strong> sketching, embroidery, tennis, hiking and romantic fantasy novels.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2><small>Contact</small>Let's connect</h2>
+      <div class="contact-grid">
+        <a href="mailto:rmh344@cornell.edu">
+          <span class="label">Email</span>
+          <span class="val">rmh344@cornell.edu</span>
+        </a>
+        <a href="https://www.linkedin.com/in/rachelhang-rothman" target="_blank" rel="noopener">
+          <span class="label">LinkedIn</span>
+          <span class="val">linkedin.com/in/rachelhang-rothman</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Rachel Hang-Rothman</div>
+</footer>
+
+<script>
+  (function(){
+    var btn=document.querySelector('.menu-btn'), list=document.getElementById('nav-links');
+    btn.addEventListener('click',function(){
+      var open=list.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open);
+      btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    });
+    list.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){list.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+    });
+    // reveal on scroll
+    var rev=[].slice.call(document.querySelectorAll('section h2, .about p, .card, .tags, .outside, .contact-grid a'));
+    rev.forEach(function(el){el.classList.add('reveal');});
+    if('IntersectionObserver' in window){
+      var ro=new IntersectionObserver(function(entries){
+        entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');ro.unobserve(en.target);}});
+      },{rootMargin:'0px 0px -8% 0px',threshold:0.05});
+      rev.forEach(function(el){ro.observe(el);});
+    } else { rev.forEach(function(el){el.classList.add('in');}); }
+    // highlight current section
+    var links=[].slice.call(list.querySelectorAll('a'));
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          if(en.isIntersecting){
+            links.forEach(function(l){l.classList.toggle('active',l.getAttribute('href')==='#'+en.target.id);});
+          }
+        });
+      },{rootMargin:'-40% 0px -55% 0px'});
+      links.forEach(function(l){var s=document.querySelector(l.getAttribute('href'));if(s)io.observe(s);});
+    }
+  })();
+</script>
+</body>
+</html>
